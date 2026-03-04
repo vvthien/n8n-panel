@@ -24,7 +24,7 @@ INSTALL_PATH="/usr/local/bin/n8n-host" # Duong dan cai dat script
 # --- Ham Kiem tra ---
 check_root() {
   if [[ $EUID -ne 0 ]]; then
-    echo -e "\n${RED}[!] Loi: Ban can chay script voi quyen Quan tri vien (root).${NC}\n"
+    echo -e "\n${RED}[!] Loi: Ban can chay script voi quyen Quan tri vien meow (root).${NC}\n"
     exit 1
   fi
 }
